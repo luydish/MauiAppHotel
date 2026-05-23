@@ -4,15 +4,15 @@
              x:Class="MauiAppHotel.Views.ContratacaoHospedagens"
              Title="ContratacaoHospedagens"
              NavigationPage.HasNavigationBar="False"
-             BackgroundColor="{StaticResource MidnightBlue}">
+             BackgroundColor="{StaticResource Tertiary}">
     <VerticalStackLayout VerticalOptions="CenterAndExpand"
-                         Padding="10">
+        Padding="10">
         <Label 
             Text="CALCULO DA DIÁRIA"
       FontFamily="SupermercadoOne-Regular" 
             FontSize="50"
-            TextColor="{StaticResource Primary}"/>
-        <Frame Padding="15">
+            TextColor="{StaticResource Amarelo}"/>
+        <Frame Padding="25">
             <VerticalStackLayout>
                 <Grid RowDefinitions="Auto , Auto"
                       ColumnDefinitions="* ,* ,2* ">
@@ -23,7 +23,7 @@
                  
 
                     <Label Grid.Row="0" Grid.Column="1"
-                           TextColor="{StaticResource Primary}"
+                           TextColor="{StaticResource Amarelo}"
                            Text="{Binding Value}"
                            BindingContext="{x:Reference stp_adultos}"
                            />
@@ -62,12 +62,13 @@
                         ItemDisplayBinding="{Binding Descricao}"/>
 
 
-                <Frame Padding="10"
-                       Margin="10">
+                <Frame Padding="30"
+                       Margin="5">
                     <VerticalStackLayout>
                         <Label Text="Período da Estadia"/>
                         <HorizontalStackLayout>
-                            <Label Text="Check-in:"/>
+                            <Label Text="Check-in:"
+                                   TextColor="{StaticResource Amarelo}"/>
                             <DatePicker x:Name="dtpck_checkin"
                                         DateSelected="dtpck_checkin_DateSelected"
                                         Format="dd/MM/yyyy" />
@@ -75,7 +76,8 @@
 
                         </HorizontalStackLayout>
                         <HorizontalStackLayout>
-                            <Label Text="Check-out:"/>
+                            <Label Text="Check-out:" 
+                                   TextColor="MidnightBlue"/>
                             <DatePicker x:Name="dtpck_checkout"
                                         Format="dd/MM/yyyy" />
 
@@ -85,7 +87,12 @@
                     
                 </Frame>
 
-                <Button Text="Avançar" Clicked="Button_Clicked"/>
+                <Button  x:Name="BtnAvancar" Text="Avançar" 
+                         TextColor="MidnightBlue" 
+                         Clicked="Button_Clicked" 
+                         Pressed="BtnAvancar_Pressed"   
+                         Released="BtnAvancar_Released"/>
+  
 
             </VerticalStackLayout>
 

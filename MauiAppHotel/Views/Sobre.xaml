@@ -5,16 +5,31 @@
             NavigationPage.HasNavigationBar="False"
              BackgroundColor="{StaticResource MidnightBlue}">
 
-    <VerticalStackLayout Padding="50">
+    <VerticalStackLayout Padding="55">
 
-        <Label Text="Desenvolvedor: Luydi Santos Souza"
+        <Frame BackgroundColor="{StaticResource Black}">
+
+            <Label Text="Desenvolvedor: Luydi Santos Souza"
+               TextColor="{StaticResource Amarelo}"
                FontSize="24"
                HorizontalOptions="Center"/>
+
+        </Frame>
 
 
         <Label Text="Ano de Desenvolvimento: 2026"
        FontSize="24"
        HorizontalOptions="End"/>
+
+
+        <Button x:Name="BtnVoltar2" Text="Voltar"
+         HorizontalOptions="Center"
+         Clicked="Voltar_Clicked"  
+         Pressed="BtnVoltar2_Pressed"
+         Released="BtnVoltar2_Released"
+         
+              
+                />
 
 
     </VerticalStackLayout>

@@ -11,15 +11,15 @@
          FontSize="50"
          HorizontalTextAlignment="Center"/>
         <Frame Margin="10">
-            <HorizontalStackLayout>
+            <HorizontalStackLayout Spacing="190">
                 <HorizontalStackLayout>
-                    <Label Text="Adultos:     "/>
-                    <Label Text="{Binding QntAdultos}" TextColor="{StaticResource Primary }"/>
+                    <Label Text="Adultos:     " TextColor="{StaticResource Primary}"/>
+                    <Label Text="{Binding QntAdultos}" TextColor="{StaticResource Amarelo }"/>
 
                 </HorizontalStackLayout>
 
                 <HorizontalStackLayout>
-                    <Label Text="Crianças:    "/>
+                    <Label Text="Crianças:    " TextColor="{StaticResource Amarelo}"/>
                     <Label Text="{Binding QntCriancas}" TextColor="{StaticResource Primary }"/>
 
                 </HorizontalStackLayout>
@@ -55,19 +55,23 @@
             <HorizontalStackLayout>
                 <Label Text="Valor Total: "/>
                 <Label Text="{Binding ValorTotal, StringFormat='{}{0:c}'}"
-                       TextColor="{StaticResource Primary}"/>
+                       TextColor="{StaticResource Amarelo}"/>
 
             </HorizontalStackLayout>
             
         </Frame>
 
-        <Button Text="Voltar"
+        <Button x:Name="BtnVoltar" Text="Voltar"
                 HorizontalOptions="Center"
-                Clicked="Button_Clicked" />
+                Clicked="Button_Clicked" 
+                Pressed="BtnVoltar_Pressed"   
+                Released="BtnVoltar_Released"/>
 
-        <Button Text="Sobre"
+        <Button  x:Name="BtnSob" Text="Sobre"
         HorizontalOptions="Center" 
-        Clicked="Sobre_Clicked"/>
+        Clicked="Sobre_Clicked"
+        Pressed="BtnSob_Pressed"
+        Released="BtnSob_Released"/>
 
 
     </VerticalStackLayout>

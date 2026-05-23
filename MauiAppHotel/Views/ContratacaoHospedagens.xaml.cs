@@ -19,9 +19,24 @@ public partial class ContratacaoHospedagens : ContentPage
 		dtpck_checkout.MinimumDate = dtpck_checkin.Date.AddDays(1);
 		dtpck_checkout.MaximumDate = dtpck_checkin.Date.AddMonths(6);
     }
+    private async void BtnAvancar_Pressed(object sender, EventArgs e)
+    {
+        await Task.WhenAll(
+            BtnAvancar.ScaleTo(0.95, 80),
+            BtnAvancar.FadeTo(0.8, 80)
+        );
+    }
 
+    private async void BtnAvancar_Released(object sender, EventArgs e)
+    {
+        await Task.WhenAll(
+            BtnAvancar.ScaleTo(1, 80),
+            BtnAvancar.FadeTo(1, 80)
+        );
+    }
     private async void Button_Clicked(object sender, EventArgs e)
     {
+
 		try
 		{
 			Hospedagens h = new Hospedagens 
@@ -57,5 +72,6 @@ public partial class ContratacaoHospedagens : ContentPage
 		dtpck_checkout.MinimumDate = data_selecionada_checkin.AddDays(1);
 		dtpck_checkout.MaximumDate = data_selecionada_checkin.AddMonths(6);
     }
+   
 }
 
